@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+# raw downloads and model checkpoints are re-creatable (see code/README.md)
+Target_Journal_Submission/code/data/
+Target_Journal_Submission/code/checkpoints/
